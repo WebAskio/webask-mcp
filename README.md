@@ -16,6 +16,8 @@
   <a href="LICENSE"><img alt="Лицензия MIT" src="https://img.shields.io/badge/license-MIT-24292f?style=flat-square"></a>
 </p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-webaskio-webask-mcp-f1de9cbf/badge.svg)](https://www.tensorblock.co/mcp/servers/github-webaskio-webask-mcp-f1de9cbf)
+
 MCP-сервер [WebAsk](https://webask.io) и готовые навыки (skills) для ИИ-ассистента. Ассистент соберёт
 анкету по описанию, проверит её перед запуском, прочитает ответы и сделает отчёт для заказчика. Вы только
 говорите, что нужно.

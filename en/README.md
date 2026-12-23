@@ -16,6 +16,8 @@
   <a href="../LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-24292f?style=flat-square"></a>
 </p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-webaskio-webask-mcp-f1de9cbf/badge.svg)](https://www.tensorblock.co/mcp/servers/github-webaskio-webask-mcp-f1de9cbf)
+
 The [WebAsk](https://webask.io) MCP server plus ready-made skills for your AI assistant. It builds a survey
 from a plain-language brief, checks it before launch, reads the answers and prepares a report for your
 client. You just say what you need.
